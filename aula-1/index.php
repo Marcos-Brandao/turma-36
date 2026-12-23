@@ -14,13 +14,18 @@ $saudacao = "Olá! ";
 // TIPOS DE DADOS -> Tipos das informacoes que podem ser armazenadas. Identifica a informacao.
 
 $aluno = "Maria"; //STRING -> cadeia de caracteres
-$idade = 26; // INT
-$altura = 1.70; // FLOAT
+$idade = 26;      // INT
+$altura = 1.70;  // FLOAT
 
-$estudante = true; // BOOL
-$vazio = null; //NULL
+$res = $altura + $idade;
+echo $res;
+
+$estudante = false; // BOOL
+$vazio = null; //NULL -> nulo
 
 // ARRAY INDEXADO -> identifica os valores em um array simples -> indice = posicao -1
+
+$vazio = "mario";
 
 $frutas  = ["Uva", "Banana", "Laranja", "Goiaba", "Manga"];
 

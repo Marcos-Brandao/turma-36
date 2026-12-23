@@ -1,8 +1,8 @@
 <?php 
 
-echo "Ola Mundo \n";
+echo "Ola Mundo \n"; // STRING 
 
-$total = 142.50; // FLOAT
+$total = 142.50; // FLOAT 
 $qtd_de_amigos = 5;
 
 $divisao = $total / $qtd_de_amigos;
